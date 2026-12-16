@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid records,Valid records: 24,PASS,Evidence/T01-normal.png
+T02,Empty input,Reject empty input,Empty input,PASS,Evidence/T02-empty.png
+T03,Invalid severity,Reject invalid severity,Invalid severity,PASS,Evidence/T03-constraint.png

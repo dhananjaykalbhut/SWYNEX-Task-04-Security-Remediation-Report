@@ -1,0 +1,3 @@
+﻿event_id,asset,severity,event_type,decision,priority,recommended_action,retest_evidence
+EVENT-0004,LAB-02,high,login,allow,P1,Verify login authorization,Authentication logs and access authorization records
+EVENT-0022,LAB-02,high,configuration_change,allow,P1,Verify configuration change approval,Configuration audit logs and approved change records

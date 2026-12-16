@@ -1,0 +1,21 @@
+SECURITY EVENT ANALYSIS
+=======================
+
+Total Events: 24
+
+SEVERITY SUMMARY
+low: 10
+high: 10
+medium: 4
+
+EVENT TYPE SUMMARY
+access_denied: 8
+configuration_change: 11
+login: 5
+
+ASSET SUMMARY
+LAB-02: 10
+LAB-01: 8
+LAB-03: 6
+
+High Priority Events: 10

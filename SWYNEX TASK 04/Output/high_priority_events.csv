@@ -1,0 +1,11 @@
+event_id,asset,service,severity,event_type,decision
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny
+EVENT-0004,LAB-02,Consultation,high,login,allow
+EVENT-0005,LAB-03,Repair,high,login,deny
+EVENT-0008,LAB-03,Installation,high,configuration_change,review
+EVENT-0012,LAB-03,Repair,high,configuration_change,review
+EVENT-0013,LAB-02,Repair,high,access_denied,review
+EVENT-0014,LAB-01,Consultation,high,login,review
+EVENT-0017,LAB-01,Consultation,high,access_denied,review
+EVENT-0020,LAB-02,Repair,high,login,review
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow
